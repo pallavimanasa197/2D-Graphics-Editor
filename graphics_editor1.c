@@ -2,10 +2,9 @@
 #include <stdlib.h>
 #include <math.h>
 #include <string.h>
-
 #define ROWS 30
 #define COLS 80
-#define MAX_OBJECTS 300
+#define MAX_OBJECTS 500
 
 typedef struct
 {
@@ -361,7 +360,7 @@ int main()
     {
         printf("\n");
         printf("=====================================\n");
-        printf("         ASCII 2DGRAPHICS EDITOR\n");
+        printf("         ASCII 2D GRAPHICS EDITOR\n");
         printf("=====================================\n");
         printf("1. Add Line\n");
         printf("2. Add Rectangle\n");
